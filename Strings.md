@@ -1,4 +1,5 @@
 * Always use single quotes `''` for strings
+* Double quotes `"` are only used for docstrings
 
 **✅ Do**
 ```python
