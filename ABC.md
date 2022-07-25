@@ -21,7 +21,7 @@ class Building:
 class BuildingABC:
     pass
 
-class IBuilding:
+class IBuilding(ABC):
     pass
 
 class Building(metaclass=ABCMeta):
