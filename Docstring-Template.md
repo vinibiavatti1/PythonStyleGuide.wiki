@@ -14,7 +14,7 @@ Abstract Methods:
 Args:
     value: Positional argument description with some information and with
         break line for multi-line description.
-    *values: Arbitraty argument description.
+    *values: Arbitrary argument description.
     **kwvalue: Keyword argument description.
 
 Returns:
