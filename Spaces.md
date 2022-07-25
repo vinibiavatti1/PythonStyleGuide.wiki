@@ -1,17 +1,18 @@
-* Never use inline expressions for conditions and loops
+* Do not use unnecessary spaces (Except for inline comments)
+* Do not align the content vertically
 
 **✅ Do**
 ```python
-if True:
-    pass
+values = [1, 2, 3, 4]
 
-for i in range(10):
-    pass
+name = 'John'
+surname = 'Due'
 ```
 
 **❌ Don't**
 ```python
-if True: pass
+values = [ 1, 2, 3, 4 ]
 
-for i in range(10): pass
+name    = 'John'
+surname = 'Due'
 ```
