@@ -1,16 +1,10 @@
-1. [[Introduction]]
-2. [[Zen of Python]]
-3. [[Python Programming Language]]
-4. [[PEPs]]
-5. [[Type Hints]]
-6. [[Style Guide]]
-7. Structural Naming Conventions
+1. Structural Naming Conventions
     1. [[Project Name]]
     2. [[Packages]]
     3. [[Modules]]
     4. [[Main Module]]
     5. [[Test Module]]
-8. Format Conventions
+2. Format Conventions
     1. [[Line Length 79]]
     2. [[Blank Lines]]
     3. [[Indentation]]
@@ -19,7 +13,7 @@
     6. [[Backslash]]
     7. [[Strings]]
     8. [[End of File EOF]]
-9. Code Naming Conventions
+3. Code Naming Conventions
     1. [[Variables]]
     2. [[Constants]]
     3. [[Functions]]
@@ -32,7 +26,7 @@
     10. [[Errors]]
     11. [[Error Alias]]
     12. [[Reserved Words]]
-10. Access Modifiers
+4. Access Modifiers
     1. [[Module Variables Access]]
     2. [[Module Constants Access]]
     3. [[Module Functions Access]]
@@ -41,25 +35,25 @@
     6. [[Class Constants Access]]
     7. [[Class Attributes Access]]
     8. [[Class Methods Access]]
-11. Importation
+5. Importation
     1. [[Import Location]]
     2. [[Multiple Module Imports]]
     3. [[Multiple Module Resource Imports]]
     4. [[Import Alias]]
     5. [[Order]]
-12. Functions and Methods
+6. Functions and Methods
     1. [[Parameters]]
     2. [[Arguments]]
     3. [[Function and Method Calls]]
     4. [[Static Methods]]
     5. [[Class Methods]]
     6. [[Instance Methods]]
-13. Documentation
+7. Documentation
     1. [[Inline Comments]]
     2. [[Multiple Line Comments]]
     3. [[Section Comments]]
     4. [[Docstrings]]
-14. Templates and Snippets
+8. Templates and Snippets
     1. [[Module Template]]
     2. [[Class Template]]
     3. [[Docstring Template]]
