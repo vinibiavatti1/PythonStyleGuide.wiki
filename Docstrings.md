@@ -6,7 +6,7 @@
 * If you use docstring for an empty class, function or method, don't use ellipses `...` or the `pass` keyword. It is not necessary
 * Do not create blank lines between the documented resource and the docstring
 
-> You can use the [docstring template](#docstring-template) to facilitate the creation of the docstring
+> You can use the [[Docstring Template]] to facilitate the creation of the docstring
 
 **✅ Do**
 ```python
