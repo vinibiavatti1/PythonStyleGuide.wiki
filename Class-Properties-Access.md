@@ -3,16 +3,16 @@
 class Person:
     # Public
     @property
-    def name() -> str:
+    def name(self) -> str:
         ...
 
     # Protected
     @property
-    def _surname() -> str:
+    def _surname(self) -> str:
         ...
 
     # Private
     @property
-    def __age() -> int:
+    def __age(self) -> int:
         ...
 ```
