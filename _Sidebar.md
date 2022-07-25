@@ -50,6 +50,7 @@
     4. [[Static Methods]]
     5. [[Class Methods]]
     6. [[Instance Methods]]
+    7. [[Instace Properties]]
 7. Documentation
     1. [[Inline Comments]]
     2. [[Multiple Line Comments]]
