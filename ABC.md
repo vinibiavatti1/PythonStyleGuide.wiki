@@ -21,6 +21,9 @@ class Building:
 class BuildingABC:
     pass
 
+class IBuilding:
+    pass
+
 class Building(metaclass=ABCMeta):
     pass
 ```
