@@ -47,7 +47,6 @@
     3. [[Multiple Module Resource Imports]]
     4. [[Import Alias]]
     5. [[Order]]
-    6. [[Functions and Methods]]
 11. Functions and Methods
     1. [[Parameters]]
     2. [[Arguments]]
