@@ -28,8 +28,10 @@ class Person:
 ```python
 class Person:
 
+    # Using normal method as getter
     def get_name(self) -> str:
         return self.name
-
+ 
+    # Using property() function
     name = property(fget=..., fset=..., fdel=..., doc=...)
 ```
