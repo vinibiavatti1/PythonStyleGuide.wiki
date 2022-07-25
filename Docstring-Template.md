@@ -1,7 +1,6 @@
 * Remove the content that will not be used
 * Try to always follow this template to keep the same organization
 
-`Docstring Template`
 ```python
 """
 Summary of the resource here.
