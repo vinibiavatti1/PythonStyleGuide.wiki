@@ -19,7 +19,7 @@
     6. [[Backslash]]
     7. [[Strings]]
     8. [[End of File EOF]]
-8. Code Naming Conventions
+9. Code Naming Conventions
     1. [[Variables]]
     2. [[Constants]]
     3. [[Functions]]
@@ -32,7 +32,7 @@
     10. [[Errors]]
     11. [[Error Alias]]
     12. [[Reserved Words]]
-9. Access Modifiers
+10. Access Modifiers
     1. [[Module Variables Access]]
     2. [[Module Constants Access]]
     3. [[Module Functions Access]]
@@ -41,23 +41,25 @@
     6. [[Class Constants Access]]
     7. [[Class Attributes Access]]
     8. [[Class Methods Access]]
-10. Importation
+11. Importation
     1. [[Import Location]]
     2. [[Multiple Module Imports]]
     3. [[Multiple Module Resource Imports]]
     4. [[Import Alias]]
     5. [[Order]]
-11. Functions and Methods
+12. Functions and Methods
     1. [[Parameters]]
     2. [[Arguments]]
     3. [[Function and Method Calls]]
     4. [[Static Methods]]
     5. [[Class Methods]]
     6. [[Instance Methods]]
-12. Documentation
+13. Documentation
     1. [[Inline Comments]]
     2. [[Multiple Line Comments]]
     3. [[Section Comments]]
     4. [[Docstrings]]
-    5. [[Docstring Template]]
-    6. [[Comment Snippets]]
+14. Templates and Snippets
+    1. [[Class Template]]
+    2. [[Docstring Template]]
+    3. [[Comment Snippets]]
