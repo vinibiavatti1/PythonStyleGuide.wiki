@@ -11,7 +11,7 @@
     4. [[Main Module]]
     5. [[Test Module]]
 8. [[Format Conventions]]
-    1. [[Line Length 79]](#line-length-79)
+    1. [[Line Length 79]]
     2. [[Blank Lines]]
     3. [[Indentation]]
     4. [[Spaces]]
