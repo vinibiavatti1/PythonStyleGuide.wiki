@@ -62,8 +62,9 @@
     1. [[Multiple Line Comments]]
     1. [[Section Comments]]
     1. [[Docstrings]]
-1. Templates and Snippets
+1. Resources
     1. [[Module Template]]
     1. [[Class Template]]
     1. [[Docstring Template]]
     1. [[Comment Snippets]]
+    1. [[Editorconfig]]
