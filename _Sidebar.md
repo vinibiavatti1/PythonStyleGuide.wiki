@@ -1,4 +1,4 @@
-0. [[Introduction]]
+1. [[Home]]
 1. Structural Naming Conventions
     1. [[Project Name]]
     2. [[Packages]]
