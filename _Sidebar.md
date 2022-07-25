@@ -29,6 +29,8 @@
     1. [[Reserved Words]]
 1. Object-Oriented Programming
     1. [[ABC]]
+    1. [[ABC Constructor]]
+    1. [[Abstract Methods]]
     1. [[Interfaces]]
     1. [[Mixins]]
     1. [[Inheritance]]
