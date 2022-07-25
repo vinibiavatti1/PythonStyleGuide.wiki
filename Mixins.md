@@ -4,21 +4,21 @@
 **✅ Do**
 ```python
 # Mixin suffix
-class DictMixin():
+class JSONMixin():
     ...
 
 # Mixin as first base
-class Child(DictMixin, BaseClass):
+class Child(JSONMixin, BaseClass):
     ...
 ```
 
 **❌ Don't**
 ```python
 # Without mixin suffix
-class Dict():
+class JSON():
     ...
 
 # Mixin as second base (wrong)
-class Child(BaseClass, DictMixin):
+class Child(BaseClass, JSONMixin):
     ...
 ```
