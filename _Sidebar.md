@@ -27,12 +27,12 @@
     1. [[Errors]]
     1. [[Error Alias]]
     1. [[Reserved Words]]
-1. Object-Oriented Programming
+1. Inheritance
     1. [[ABC]]
     1. [[Abstract Methods]]
     1. [[Interfaces]]
     1. [[Mixins]]
-    1. [[Inheritance]]
+    1. [[Super]]
 1. Access Modifiers
     1. [[Module Variables Access]]
     1. [[Module Constants Access]]
