@@ -30,7 +30,6 @@
 1. Inheritance
     1. [[ABC]]
     1. [[Abstract Methods]]
-    1. [[Interfaces]]
     1. [[Mixins]]
     1. [[Super]]
 1. Access Modifiers
