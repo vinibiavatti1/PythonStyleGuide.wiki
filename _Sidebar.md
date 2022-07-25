@@ -18,7 +18,7 @@
     5. [[Spaces]]
     6. [[Backslash]]
     7. [[End of File EOF]]
-8. [[Code Naming Conventions]]
+8. Code Naming Conventions
     1. [[Variables]]
     2. [[Constants]]
     3. [[Functions]]
