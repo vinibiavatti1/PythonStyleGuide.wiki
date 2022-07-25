@@ -57,3 +57,7 @@ All of examples count on type hints. However, you can use this style guide witho
 This style guide is separated by sections, where each section corresponds to good practices for coding in a specific syntax/context. Here you can find naming conventions, indentation tips, comment hints, etc. You can also find reasons for the usage of some style, _do_ and _don'ts_, and examples.
 
 If you have some suggestion/question, be free to open an issue to this repository, and we will evaluate your orders with all of will.
+
+### Getting Started
+
+First Convention: [[Project Name]]
