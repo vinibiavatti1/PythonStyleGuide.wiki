@@ -2,9 +2,7 @@
 
 ```python
 """
-Class Template
-
-* This fiel should be used as a template for class creation/implementation.
+Module summary.
 """
 from abc import ABC, abstractmethod
 from typing import (
