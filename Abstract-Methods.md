@@ -1,4 +1,4 @@
-* Always use the `@abstractmethod` as the decorator for abstract methods
+* Always use the `@abstractmethod` as the decorator for required abstract methods
 * For non-required abstract methods, use the `pass` or docstring in the implementation
 * For required abstract methods, raise a `NotImplementedError` error as default implementation
 
@@ -7,7 +7,6 @@
 class Building(ABC):
 
     # Non-required
-    @abstractmethod
     def destroy(self) -> None:
         pass
 
@@ -23,7 +22,7 @@ class Building(ABC):
 
     # Needs implementation without @abstractmethod
     def build(self) -> None:
-        pass 
+        raise NotImplementedError()
 
     # Required but does not raises an error
     @abstractmethod
