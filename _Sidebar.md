@@ -36,6 +36,7 @@
     6. [[Class Constants Access]]
     7. [[Class Attributes Access]]
     8. [[Class Methods Access]]
+    9. [[Class Properties Access]]
 5. Importation
     1. [[Import Location]]
     2. [[Multiple Module Imports]]
