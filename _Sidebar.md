@@ -4,13 +4,13 @@
 4. [[PEPs]]
 5. [[Type Hints]]
 6. [[Style Guide]]
-7. [[Structural Naming Conventions]]
+7. Structural Naming Conventions
     1. [[Project Name]]
     2. [[Packages]]
     3. [[Modules]]
     4. [[Main Module]]
     5. [[Test Module]]
-8. [[Format Conventions]]
+8. Format Conventions
     1. [[Line Length 79]]
     2. [[Blank Lines]]
     3. [[Indentation]]
@@ -30,7 +30,7 @@
     10. [[Errors]]
     11. [[Error Alias]]
     12. [[Reserved Words]]
-9. [[Access Modifiers]]
+9. Access Modifiers
     1. [[Module Variables]]
     2. [[Module Constants]]
     3. [[Module Functions]]
@@ -39,21 +39,21 @@
     6. [[Class Constants]]
     7. [[Class Attributes]]
     8. [[Class Methods]]
-10. [[Strings]]
-11. [[Importation]]
+10. Strings
+11. Importation
     1. [[Import Location]]
     2. [[Multiple Module Imports]]
     3. [[Multiple Module Resource Imports]]
     4. [[Import Alias]]
     5. [[Order]]
-12. [[Functions and Methods]]
+12. Functions and Methods
     1. [[Parameters]]
     2. [[Arguments]]
     3. [[Function and Method Calls]]
     4. [[Static Methods]]
     5. [[Class Methods]]
     6. [[Instance Methods]]
-13. [[Documentation]]
+13. Documentation
     1. [[Inline Comments]]
     2. [[Multiple Line Comments]]
     3. [[Section Comments]]
