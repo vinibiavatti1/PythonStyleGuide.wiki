@@ -41,21 +41,21 @@
     6. [[Class Constants]]
     7. [[Class Attributes]]
     8. [[Class Methods]]
-10. Strings
-11. Importation
+10. Importation
     1. [[Import Location]]
     2. [[Multiple Module Imports]]
     3. [[Multiple Module Resource Imports]]
     4. [[Import Alias]]
     5. [[Order]]
-12. Functions and Methods
+    6. [[Functions and Methods]]
+11. Functions and Methods
     1. [[Parameters]]
     2. [[Arguments]]
     3. [[Function and Method Calls]]
     4. [[Static Methods]]
     5. [[Class Methods]]
     6. [[Instance Methods]]
-13. Documentation
+12. Documentation
     1. [[Inline Comments]]
     2. [[Multiple Line Comments]]
     3. [[Section Comments]]
