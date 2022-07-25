@@ -1,7 +1,3 @@
-### Welcome
-
-Welcome to the Python Style Guide. Follow this document to improve and learn some good practices for Python development. Take a look at [Introduction](#introduction) to start, or check the index below.
-
 ### Introduction
 
 This Python style guide was made focusing in the essential to create a clean and maintainable code. I really encourage the usage of any style guide, since this guarantees that your code can be easily understood by developers. There are other styles guides made from big projects/companies, and I have to confess that some tips of this style guide was obtained from these documents, but, another tips I created by myself.
