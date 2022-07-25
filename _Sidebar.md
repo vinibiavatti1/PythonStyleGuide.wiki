@@ -23,7 +23,7 @@
     1. [[Variables]]
     2. [[Constants]]
     3. [[Functions]]
-    4. [[Parameters]]
+    4. [[Function Parameters]]
     5. [[Classes]]
     6. [[Methods]]
     7. [[Magic Methods]]
