@@ -8,6 +8,9 @@ Summary of the resource here.
 Attributes:
     name: Class attribute description here
 
+Abstract Methods:
+    build: Summary for build abstract method
+
 Args:
     value: Positional argument description with some information and with
         break line for multi-line description.
