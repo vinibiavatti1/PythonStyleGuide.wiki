@@ -16,4 +16,7 @@ class Building:
 
 class BuildingABC(ABC):
     pass
+
+class Building(metaclass=ABCMeta):
+    pass
 ```
