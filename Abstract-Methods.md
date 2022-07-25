@@ -9,7 +9,9 @@ class Building(ABC):
     # Non-required
     @abstractmethod
     def destroy(self) -> None:
-        pass 
+        """
+        Method summary.
+        """
 
     # Required
     @abstractmethod
