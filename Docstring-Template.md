@@ -5,8 +5,8 @@
 """
 Summary of the resource here.
 
-Attributes:
-    name: Class attribute description here
+Properties:
+    name: Class property description here
 
 Abstract Methods:
     build: Summary for build abstract method
