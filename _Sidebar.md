@@ -60,6 +60,7 @@
     3. [[Section Comments]]
     4. [[Docstrings]]
 14. Templates and Snippets
-    1. [[Class Template]]
-    2. [[Docstring Template]]
-    3. [[Comment Snippets]]
+    1. [[Module Template]]
+    2. [[Class Template]]
+    3. [[Docstring Template]]
+    4. [[Comment Snippets]]
