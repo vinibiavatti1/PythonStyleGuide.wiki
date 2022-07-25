@@ -21,7 +21,7 @@ class Building(ABC):
 ```python
 class Building(ABC):
 
-    # Needs implementation withour @abstractmethod
+    # Needs implementation without @abstractmethod
     def build(self) -> None:
         pass 
 
