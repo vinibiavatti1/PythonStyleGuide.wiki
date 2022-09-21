@@ -4,7 +4,6 @@ To create a snippet, just create a file with the name `python.code-snippets.json
 
 |Snippet|Description|
 |---|---|
-|`""`|Docstring Comment|
 |`##`|Section Comment|
 |`###`|Sub Section Comment|
 
@@ -12,16 +11,6 @@ To create a snippet, just create a file with the name `python.code-snippets.json
 
 ```json
 {
-    "Docstring Comment": {
-        "scope": "python",
-        "prefix": "\"\"",
-        "body": [
-            "\"\"\"",
-            "${1:comment}",
-            "\"\"\""
-        ],
-        "description": "Create a docstring comment"
-    },
     "Section Comment": {
         "scope": "python",
         "prefix": "##",
